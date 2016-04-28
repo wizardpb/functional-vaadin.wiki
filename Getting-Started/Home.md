@@ -6,4 +6,4 @@ It also requires that the UI be event driven. In a simple interface, this is not
 Functional Vaadin is intended to solve these two problems
 
 # A Solution
-I've looked to two fairly well known techniques to solve these two issues: a homoiconic DSL for definition the UI structure, and an FRP solution for defining the behavior. The intention is that together, these two can be used to produce a definition of a complex UI which is easy to understand and reason about.
+I've looked to two fairly well known techniques to solve these two issues: a homoiconic DSL for definition of the UI structure, and an FRP solution for defining the behavior. The intention is that together, these two can be used to produce a definition of a complex UI which is easy to understand and reason about.
