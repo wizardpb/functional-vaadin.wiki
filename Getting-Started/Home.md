@@ -3,7 +3,7 @@ Vaadin has a number of advantages over more traditional Javascript based framewo
 
 It also requires that the UI be event driven. In a simple interface, this is not so much of a problem, but as it grows, and multiple UIs become involved, the usual problems of event storms, unexpected behavior and difficulty of debugging raise their ugly heads.
 
-Functional Vaadin is intended to solve these to problems
+Functional Vaadin is intended to solve these two problems
 
 # A Solution
-I've looked to two fairly well known techniques to solve these two issues: a homoiconic DSL for definition the UI structure, and an FRP solution for defining the behavior. The intention is that together, these two produce a definition of a complex UI which is easy to understand and reason about.
+I've looked to two fairly well known techniques to solve these two issues: a homoiconic DSL for definition the UI structure, and an FRP solution for defining the behavior. The intention is that together, these two can be used to produce a definition of a complex UI which is easy to understand and reason about.
