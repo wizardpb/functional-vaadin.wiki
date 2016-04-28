@@ -7,3 +7,5 @@ Functional Vaadin is intended to solve these two problems
 
 # A Solution
 I've looked to two fairly well known techniques to solve these two issues: a homoiconic DSL for definition of the UI structure, and an FRP solution for defining the behavior. The intention is that together, these two can be used to produce a definition of a complex UI which is easy to understand and reason about.
+
+Clojure is an especially attractive language in which to implement this. Its own homoiconic property can be used to directly reflect the structure of a UI as a series of nested function/macro calls, and it's flexible polymorphic dispatch makes internal implementation much easier than Java or other OO based languages
