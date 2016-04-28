@@ -1,3 +1,1 @@
-# Motivation
-# Problem Statement
-# Solution
+#The Problem
