@@ -83,6 +83,5 @@ Using functional-vaadin we would then have:
 
 Notice the addition of the 'defui' call. This sets the context for the UI builder, and sets it's second argument as the content of the UI.
 
-  
 
 [builder]: https://en.wikipedia.org/wiki/Builder_pattern
