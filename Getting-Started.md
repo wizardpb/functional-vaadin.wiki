@@ -29,9 +29,14 @@ These help you convert between Clojure immutable data structures and Vaadin data
 
 ## The Fundamentals
 
-Functional Vaadin implements a DSL for building and configuring Vaadin UI component hierarchies. The DSL is implemented as a [Builder pattern][builder] by providing a function for each Vaadin component. These execute in a context that holds state for the building.
+Functional Vaadin implements a DSL for building and configuring Vaadin UI component hierarchies. The DSL is implemented as 
+a [Builder pattern][builder] by providing a function for each Vaadin component. These execute in a context that holds 
+state for the building.
 
-Each builder function takes a set of arguments that either configure the component, or provide children (where appropriate). Thus, UI component hierarchies are built by nested calls to builder functions. The configuration arguments to the functions can be a combination of component constructor arguments and/or a Map that specifies values for any property setter (setXXX method) on the component.
+Each builder function takes a set of arguments that either configure the component, or provide children (where appropriate). 
+Thus, UI component hierarchies are built by nested calls to builder functions. The configuration arguments to the 
+functions can be a combination of component constructor arguments and/or a Map that specifies values for any property 
+setter (setXXX method) on the component.
 
 ## A Simple Example
 
@@ -51,7 +56,8 @@ This creates a VerticalLayout with two components, a Label and a TextField. Usin
 
 Not a lot simpler, but definitely an improvement.
 
-We need to put this in a UI object, so in the original case we would then create a sub-class of com.vaadin.ui.UI, and add that as the root component. The full source file would be:
+We need to put this in a UI object, so in the original case we would then create a sub-class of com.vaadin.ui.UI, and 
+add that as the root component. The full source file would be:
 
     (ns my-app.MyApplicationUI
         (import [com.vaadin.ui VerticalLayout Label TextField])
@@ -81,7 +87,8 @@ Using functional-vaadin we would then have:
         (defui main-ui
             (create-main-layout)))
 
-Notice the addition of the 'defui' call. This sets the context for the UI builder, and sets it's second argument as the content of the UI.
+Notice the addition of the 'defui' call. This sets the context for the UI builder, and sets it's second argument as the 
+content of the UI.
 
 
 [builder]: https://en.wikipedia.org/wiki/Builder_pattern
