@@ -1,0 +1,1 @@
+The full API docs are available [here](http://prajnainc.com/functional-vaadin)
