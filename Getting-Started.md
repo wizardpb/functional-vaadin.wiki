@@ -2,7 +2,7 @@
 
 The library is available as a jar on clojars.org. For Leinigen, add this to your dependencies:
 
-        [com.prajaninc/functional-vaadin "0.2.0"]
+        [com.prajaninc/functional-vaadin "0.2.1"]
 
 You will also need to add dependencies for your chosen Vaadin libraries e.g.
 
