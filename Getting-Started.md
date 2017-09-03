@@ -2,13 +2,13 @@
 
 The library is available as a jar on clojars.org. For Leinigen, add this to your dependencies:
 
-        [com.prajaninc/functional-vaadin "0.2.1"]
+        [com.prajaninc/functional-vaadin "0.2.2"]
 
 You will also need to add dependencies for your chosen Vaadin libraries e.g.
 
-        [com.vaadin/vaadin-server "7.7.3"]
-        [com.vaadin/vaadin-client-compiled "7.7.3"]
-        [com.vaadin/vaadin-themes "7.7.3"]
+        [com.vaadin/vaadin-server "7.7.9"]
+        [com.vaadin/vaadin-client-compiled "7.7.9"]
+        [com.vaadin/vaadin-themes "7.7.9"]
 
 Then simply require the namespaces you need:
 
