@@ -1,1 +1,1 @@
-The full API docs are available [here](https://github.com/wizardpb/functional-vaadin/wiki/doc)
+The full API docs are available [here](https://wizardpb.github.io/functional-vaadin/doc-0.2.2/)
